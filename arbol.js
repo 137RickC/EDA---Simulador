@@ -269,15 +269,19 @@ function reiniciarArbol(){
 
 function dibujarArbol(){
 
-    let contenedor=document.getElementById("contenedorArbol");
+    const contenedor=document.getElementById("contenedorArbol");
 
-    contenedor.innerHTML="";
+    const svg=document.getElementById("lineasArbol");
 
-    dibujarNodo(arbol.raiz,contenedor,50,20,25);
+    svg.innerHTML="";
+
+    contenedor.querySelectorAll(".nodoArbol").forEach(n=>n.remove());
+
+    dibujarNodo(arbol.raiz,contenedor,svg,500,40,220);
 
 }
 
-function dibujarNodo(nodo,contenedor,x,y,espacio){
+function dibujarNodo(nodo,contenedor,svg,x,y,espacio){
 
     if(nodo==null)
         return;
@@ -288,40 +292,85 @@ function dibujarNodo(nodo,contenedor,x,y,espacio){
 
     div.innerHTML=nodo.valor;
 
-    div.style.left=x+"%";
+    div.style.left=(x-25)+"px";
 
     div.style.top=y+"px";
 
-    aparecer(div);
-
     contenedor.appendChild(div);
 
-    dibujarNodo(
+    aparecer(div);
 
-        nodo.izquierda,
+    // Hijo izquierdo
 
-        contenedor,
+    if(nodo.izquierda!=null){
 
-        x-espacio,
+        dibujarLinea(svg,x,y+25,x-espacio,y+105);
 
-        y+80,
+        dibujarNodo(
 
-        espacio/2
+            nodo.izquierda,
+
+            contenedor,
+
+            svg,
+
+            x-espacio,
+
+            y+80,
+
+            espacio/1.8
+
+        );
+
+    }
+
+    // Hijo derecho
+
+    if(nodo.derecha!=null){
+
+        dibujarLinea(svg,x,y+25,x+espacio,y+105);
+
+        dibujarNodo(
+
+            nodo.derecha,
+
+            contenedor,
+
+            svg,
+
+            x+espacio,
+
+            y+80,
+
+            espacio/1.8
+
+        );
+
+    }
+
+}
+function dibujarLinea(svg,x1,y1,x2,y2){
+
+    const linea=document.createElementNS(
+
+        "http://www.w3.org/2000/svg",
+
+        "line"
 
     );
 
-    dibujarNodo(
+    linea.setAttribute("x1",x1);
 
-        nodo.derecha,
+    linea.setAttribute("y1",y1);
 
-        contenedor,
+    linea.setAttribute("x2",x2);
 
-        x+espacio,
+    linea.setAttribute("y2",y2);
 
-        y+80,
+    linea.setAttribute("stroke","#444");
 
-        espacio/2
+    linea.setAttribute("stroke-width","3");
 
-    );
+    svg.appendChild(linea);
 
 }

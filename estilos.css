@@ -1,0 +1,406 @@
+/* =====================================
+   ESTILOS GENERALES
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header{
+    background:#1565C0;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:17px;
+}
+
+/* =====================================
+   MENÚ
+===================================== */
+
+nav{
+    background:#0D47A1;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:15px;
+    gap:10px;
+}
+
+nav button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:white;
+
+    color:#0D47A1;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+nav button:hover{
+
+    background:#FF9800;
+
+    color:white;
+
+}
+
+/* =====================================
+   CONTENIDO
+===================================== */
+
+main{
+
+    width:90%;
+
+    margin:auto;
+
+    margin-top:30px;
+
+    margin-bottom:40px;
+
+}
+
+.seccion{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    box-shadow:0 3px 8px rgba(0,0,0,.15);
+
+}
+
+.oculto{
+
+    display:none;
+
+}
+
+h2{
+
+    margin-bottom:20px;
+
+    color:#1565C0;
+
+}
+
+/* =====================================
+   INPUT
+===================================== */
+
+input{
+
+    width:180px;
+
+    padding:10px;
+
+    font-size:16px;
+
+    border-radius:6px;
+
+    border:1px solid #ccc;
+
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+button{
+
+    margin-top:10px;
+
+    margin-right:8px;
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:#1565C0;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0D47A1;
+
+}
+
+/* =====================================
+   CONTENEDORES
+===================================== */
+
+.contenedor{
+
+    margin-top:30px;
+
+    min-height:220px;
+
+    border:2px dashed #999;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+/* =====================================
+   PILA
+===================================== */
+
+.pilaElemento{
+
+    width:90px;
+
+    height:45px;
+
+    background:#1976D2;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:6px;
+
+    font-weight:bold;
+
+}
+
+/* =====================================
+   COLA
+===================================== */
+
+.colaElemento{
+
+    width:70px;
+
+    height:70px;
+
+    background:#43A047;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+/* =====================================
+   LISTA
+===================================== */
+
+.listaElemento{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.nodo{
+
+    width:70px;
+
+    height:70px;
+
+    background:#FB8C00;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
+
+.flecha{
+
+    font-size:30px;
+
+    color:#444;
+
+}
+
+/* =====================================
+   ÁRBOL
+===================================== */
+
+.contenedorArbol{
+
+    margin-top:30px;
+
+    border:2px dashed #999;
+
+    min-height:400px;
+
+    position:relative;
+
+    overflow:auto;
+
+    padding:20px;
+
+}
+
+.nodoArbol{
+
+    position:absolute;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:#8E24AA;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+    box-shadow:0 3px 6px rgba(0,0,0,.2);
+
+}
+
+/* =====================================
+   EXPLICACIÓN
+===================================== */
+
+.explicacion{
+
+    margin-top:25px;
+
+    background:#E3F2FD;
+
+    border-left:6px solid #1565C0;
+
+    padding:18px;
+
+    font-size:16px;
+
+    line-height:1.6;
+
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer{
+
+    background:#1565C0;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:700px){
+
+nav{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+input{
+
+width:100%;
+
+margin-bottom:10px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+}

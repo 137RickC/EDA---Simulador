@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Estructuras de Datos</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Simulador de Estructuras de Datos</h1>
+    <p>Trabajo de Investigación Formativa - Estructura de Datos y Algoritmos</p>
+</header>
+
+<nav>
+
+    <button onclick="mostrarSeccion('inicio')">
+        Inicio
+    </button>
+
+    <button onclick="mostrarSeccion('pila')">
+        Pila
+    </button>
+
+    <button onclick="mostrarSeccion('cola')">
+        Cola
+    </button>
+
+    <button onclick="mostrarSeccion('lista')">
+        Lista
+    </button>
+
+    <button onclick="mostrarSeccion('arbol')">
+        Árbol Binario
+    </button>
+
+</nav>
+
+<main>
+
+<section id="inicio" class="seccion">
+
+<h2>Bienvenido</h2>
+
+<p>
+Este simulador permite visualizar el funcionamiento de las principales
+estructuras de datos estudiadas en el curso de
+<b>Estructura de Datos y Algoritmos.</b>
+</p>
+
+<ul>
+
+<li>Pila (Stack)</li>
+
+<li>Cola (Queue)</li>
+
+<li>Lista Enlazada</li>
+
+<li>Árbol Binario de Búsqueda</li>
+
+</ul>
+
+<p>
+Seleccione una estructura desde el menú superior.
+</p>
+
+</section>
+
+<!-- ==================== PILA ==================== -->
+
+<section id="pila" class="seccion oculto">
+
+<h2>Pila (Stack)</h2>
+
+<input
+type="number"
+id="valorPila"
+placeholder="Ingrese un número">
+
+<button onclick="pushPila()">
+Insertar
+</button>
+
+<button onclick="popPila()">
+Eliminar
+</button>
+
+<button onclick="reiniciarPila()">
+Reiniciar
+</button>
+
+<div id="contenedorPila" class="contenedor">
+
+</div>
+
+<div id="explicacionPila" class="explicacion">
+
+Esperando operaciones...
+
+</div>
+
+</section>
+
+<!-- ==================== COLA ==================== -->
+
+<section id="cola" class="seccion oculto">
+
+<h2>Cola (Queue)</h2>
+
+<input
+type="number"
+id="valorCola"
+placeholder="Ingrese un número">
+
+<button onclick="enqueueCola()">
+Insertar
+</button>
+
+<button onclick="dequeueCola()">
+Eliminar
+</button>
+
+<button onclick="reiniciarCola()">
+Reiniciar
+</button>
+
+<div id="contenedorCola" class="contenedor">
+
+</div>
+
+<div id="explicacionCola" class="explicacion">
+
+Esperando operaciones...
+
+</div>
+
+</section>
+
+<!-- ==================== LISTA ==================== -->
+
+<section id="lista" class="seccion oculto">
+
+<h2>Lista Enlazada</h2>
+
+<input
+type="number"
+id="valorLista"
+placeholder="Ingrese un número">
+
+<button onclick="insertarLista()">
+Insertar
+</button>
+
+<button onclick="eliminarLista()">
+Eliminar
+</button>
+
+<button onclick="reiniciarLista()">
+Reiniciar
+</button>
+
+<div id="contenedorLista" class="contenedor">
+
+</div>
+
+<div id="explicacionLista" class="explicacion">
+
+Esperando operaciones...
+
+</div>
+
+</section>
+
+<!-- ==================== ARBOL ==================== -->
+
+<section id="arbol" class="seccion oculto">
+
+<h2>Árbol Binario de Búsqueda</h2>
+
+<input
+type="number"
+id="valorArbol"
+placeholder="Ingrese un número">
+
+<button onclick="insertarArbol()">
+Insertar
+</button>
+
+<button onclick="eliminarArbol()">
+Eliminar
+</button>
+
+<button onclick="buscarArbol()">
+Buscar
+</button>
+
+<button onclick="reiniciarArbol()">
+Reiniciar
+</button>
+
+<div id="contenedorArbol" class="contenedorArbol">
+
+</div>
+
+<div id="explicacionArbol" class="explicacion">
+
+Esperando operaciones...
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+Proyecto desarrollado para el curso
+<b>Estructura de Datos y Algoritmos</b>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script src="pila.js"></script>
+
+<script src="cola.js"></script>
+
+<script src="lista.js"></script>
+
+<script src="arbol.js"></script>
+
+</body>
+</html>
